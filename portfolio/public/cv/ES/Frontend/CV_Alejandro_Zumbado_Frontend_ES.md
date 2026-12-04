@@ -7,7 +7,7 @@ Poás, Alajuela, Costa Rica | +506 6022-1640 | aazv.ale@gmail.com | github.com/a
 Desarrollador autodidacta especializado en interfaces web con React y experiencias interactivas 3D/WebGL. Más de 4 años construyendo UI responsivas, componentes reutilizables y experiencias inmersivas (VR web, avatares interactivos en tiempo real). Actualmente en Opal Interactive, construyendo la interfaz de un avatar con IA y apps de kiosco/AR para clientes del estudio. Cuidadoso con el rendimiento y la consistencia visual entre navegadores y dispositivos.
 
 ## Habilidades
-- **Frontend:** React, Next.js, Astro, HTML, CSS, TypeScript, JavaScript
+- **Frontend:** React, Next.js, Astro, HTML, CSS, TypeScript, JavaScript, Vue.js, Tailwind CSS
 - **Gráficos / 3D:** Three.js, WebGL, A-Frame.js (VR web), Shaders (Shader Graph)
 - **UI / UX:** Diseño responsivo, Componentes reutilizables, Accesibilidad básica, Optimización de rendimiento
 - **Herramientas:** Vite, Git/GitHub, Vitest, ESLint / Prettier
@@ -39,10 +39,10 @@ _Múltiples clientes y proyectos_
 - Mejoras de rendimiento y capacidad de respuesta de la interfaz de usuario.
 
 ## Proyectos Propios
-**NewsPulse — producto propio — newspulse.dev** _(Jun. 2026 — Actualidad)_
+**NewsPulse — producto propio — newspulse.dev** _(2026)_
 _Frontend estático de alto rendimiento_
 - Sitio construido con Astro + Tailwind CSS, optimizado para carga rápida y SEO, con contenido en 4 idiomas.
-- Despliegue continuo en Vercel disparado por cada publicación automática del pipeline de contenido.
+- Despliegue continuo en Vercel, disparado por cada publicación del pipeline de contenido.
 
 **Tinted Showdown / Cannons — juegos propios — publicados en WebGL** _(2025 — Actualidad)_
 _UI e interacción en tiempo real dentro del navegador_

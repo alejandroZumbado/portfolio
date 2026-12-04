@@ -29,7 +29,7 @@ const countFor = (id: string) =>
     <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" id="project-grid">
       {projects.map((p, i) => (
         <div class="h-full" data-reveal style={`transition-delay:${(i % 6) * 70}ms`}>
-          <ProjectCard project={p} headingLevel="h2" />
+          <ProjectCard project={p} headingLevel="h2" eager={i < 3} />
         </div>
       ))}
     </div>

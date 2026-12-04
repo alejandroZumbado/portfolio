@@ -137,8 +137,14 @@ ul.bullets li { font-size: 13px; line-height: 1.5; margin-bottom: 3px; }
 }
 
 @media print {
-  body { background: var(--bg); }
-  .page { box-shadow: none; margin: 0; max-width: 100%; padding: 26px 34px; }
+  html, body { background: var(--bg); }
+  /* No vertical padding: @page already adds margin, and the extra height spilled into a blank last page */
+  .page { box-shadow: none; margin: 0; max-width: 100%; padding: 0 34px; }
+  /* Tighter than screen so the longest CVs fit in 2 pages */
+  section { margin-bottom: 12px; }
+  .entry { margin-bottom: 9px; }
+  ul.bullets li { line-height: 1.4; margin-bottom: 2px; }
+  .two-col section { margin-bottom: 0; }
   @page { margin: 12mm; }
 }
 </style>
@@ -156,7 +162,7 @@ ul.bullets li { font-size: 13px; line-height: 1.5; margin-bottom: 3px; }
 
   <section>
     <h2>Summary</h2>
-    <p class="summary">Self-taught developer with experience in Django and Node.js building REST APIs, integrations, and server-side logic for web and VR products. Currently at Opal Interactive, contributing to Startus's NestJS backend and the server logic for an AI avatar. In parallel, I design and operate my own backend systems in production: an AI content pipeline that runs with zero human intervention, and multiplayer networking layers for games (Unity Netcode + Relay).</p>
+    <p class="summary">Self-taught developer with experience in Django and Node.js building REST APIs, integrations, and server-side logic for web and VR products. Currently at Opal Interactive, contributing to Startus's NestJS backend and the server logic for an AI avatar. In parallel, I design my own backend systems: an end-to-end AI content pipeline, and multiplayer networking layers for games (Unity Netcode + Relay).</p>
   </section>
 
   <section>
@@ -164,7 +170,7 @@ ul.bullets li { font-size: 13px; line-height: 1.5; margin-bottom: 3px; }
     <div class="skills-grid">
       <div class="skill-group">
         <b>Backend</b>
-        <div class="chip-row"><span class="chip">Django</span><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">NestJS</span><span class="chip">REST APIs</span><span class="chip">Python</span></div>
+        <div class="chip-row"><span class="chip">Django</span><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">NestJS</span><span class="chip">REST APIs</span><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">Laravel / PHP</span><span class="chip">Supabase (PostgreSQL)</span><span class="chip">SQL</span></div>
       </div>
       <div class="skill-group">
         <b>Data / AI</b>
@@ -231,10 +237,18 @@ ul.bullets li { font-size: 13px; line-height: 1.5; margin-bottom: 3px; }
     <div class="entry">
       <div class="entry-head">
         <span class="role-co">NewsPulse — personal product — newspulse.dev</span>
-        <span class="dates">Jun 2026 — Present</span>
+        <span class="dates">2026</span>
       </div>
-      <div class="sub">Fully autonomous Python backend pipeline</div>
-      <ul class="bullets"><li>Python orchestration (research → LLM writing → fact-check → publish) run on a GitHub Actions cron with no human in the loop.</li><li>Published as static JSON consumed by the frontend, with deploys triggered on every push.</li></ul>
+      <div class="sub">Automated Python backend pipeline</div>
+      <ul class="bullets"><li>Python orchestration (research → LLM writing → fact-check → publish) which ran on a GitHub Actions cron with no human in the loop.</li><li>Published as static JSON consumed by the frontend, with deploys triggered on every push.</li></ul>
+    </div>
+    <div class="entry">
+      <div class="entry-head">
+        <span class="role-co">CannonsLevelGen — personal AI product</span>
+        <span class="dates">Aug 2026 — Present</span>
+      </div>
+      <div class="sub">Self-play game AI in Python</div>
+      <ul class="bullets"><li>Python system that learns to play Cannons through self-play and uses what it learns to design new levels, running on GitHub Actions.</li></ul>
     </div>
     <div class="entry">
       <div class="entry-head">

@@ -137,8 +137,14 @@ ul.bullets li { font-size: 13px; line-height: 1.5; margin-bottom: 3px; }
 }
 
 @media print {
-  body { background: var(--bg); }
-  .page { box-shadow: none; margin: 0; max-width: 100%; padding: 26px 34px; }
+  html, body { background: var(--bg); }
+  /* No vertical padding: @page already adds margin, and the extra height spilled into a blank last page */
+  .page { box-shadow: none; margin: 0; max-width: 100%; padding: 0 34px; }
+  /* Tighter than screen so the longest CVs fit in 2 pages */
+  section { margin-bottom: 12px; }
+  .entry { margin-bottom: 9px; }
+  ul.bullets li { line-height: 1.4; margin-bottom: 2px; }
+  .two-col section { margin-bottom: 0; }
   @page { margin: 12mm; }
 }
 </style>
@@ -164,15 +170,15 @@ ul.bullets li { font-size: 13px; line-height: 1.5; margin-bottom: 3px; }
     <div class="skills-grid">
       <div class="skill-group">
         <b>Lenguajes</b>
-        <div class="chip-row"><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">Python</span><span class="chip">C#</span></div>
+        <div class="chip-row"><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">Python</span><span class="chip">C#</span><span class="chip">PHP</span><span class="chip">SQL</span></div>
       </div>
       <div class="skill-group">
         <b>Frontend</b>
-        <div class="chip-row"><span class="chip">React</span><span class="chip">Next.js</span><span class="chip">Astro</span><span class="chip">Three.js / WebGL</span><span class="chip">HTML</span><span class="chip">CSS</span></div>
+        <div class="chip-row"><span class="chip">React</span><span class="chip">Next.js</span><span class="chip">Astro</span><span class="chip">Three.js / WebGL</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Vue.js</span><span class="chip">Tailwind CSS</span></div>
       </div>
       <div class="skill-group">
         <b>Backend</b>
-        <div class="chip-row"><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">NestJS</span><span class="chip">Django</span><span class="chip">REST APIs</span></div>
+        <div class="chip-row"><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">NestJS</span><span class="chip">Django</span><span class="chip">REST APIs</span><span class="chip">FastAPI</span><span class="chip">Laravel</span><span class="chip">Supabase (PostgreSQL)</span></div>
       </div>
       <div class="skill-group">
         <b>IA / Datos</b>
@@ -235,10 +241,10 @@ ul.bullets li { font-size: 13px; line-height: 1.5; margin-bottom: 3px; }
     <div class="entry">
       <div class="entry-head">
         <span class="role-co">NewsPulse — producto propio — newspulse.dev</span>
-        <span class="dates">Jun. 2026 — Actualidad</span>
+        <span class="dates">2026</span>
       </div>
-      <div class="sub">Pipeline de noticias 100% autónomo, generado por IA</div>
-      <ul class="bullets"><li>Pipeline en Python que investiga noticias vía RSS, redacta artículos en 4 idiomas con un LLM y verifica los hechos contra las fuentes originales antes de publicar.</li><li>Frontend estático con Astro + Tailwind, desplegado en Vercel; publicación automática por cron de GitHub Actions sin intervención humana.</li></ul>
+      <div class="sub">Pipeline de noticias automatizado con IA</div>
+      <ul class="bullets"><li>Pipeline en Python que investiga noticias vía RSS, redacta artículos en 4 idiomas con un LLM y verifica los hechos contra las fuentes originales antes de publicar.</li><li>Frontend estático con Astro + Tailwind, desplegado en Vercel; publicación automatizada con cron de GitHub Actions.</li></ul>
     </div>
     <div class="entry">
       <div class="entry-head">

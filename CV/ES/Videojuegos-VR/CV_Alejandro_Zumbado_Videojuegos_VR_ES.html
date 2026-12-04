@@ -137,8 +137,14 @@ ul.bullets li { font-size: 13px; line-height: 1.5; margin-bottom: 3px; }
 }
 
 @media print {
-  body { background: var(--bg); }
-  .page { box-shadow: none; margin: 0; max-width: 100%; padding: 26px 34px; }
+  html, body { background: var(--bg); }
+  /* No vertical padding: @page already adds margin, and the extra height spilled into a blank last page */
+  .page { box-shadow: none; margin: 0; max-width: 100%; padding: 0 34px; }
+  /* Tighter than screen so the longest CVs fit in 2 pages */
+  section { margin-bottom: 12px; }
+  .entry { margin-bottom: 9px; }
+  ul.bullets li { line-height: 1.4; margin-bottom: 2px; }
+  .two-col section { margin-bottom: 0; }
   @page { margin: 12mm; }
 }
 </style>

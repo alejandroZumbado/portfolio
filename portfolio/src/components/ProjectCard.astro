@@ -5,8 +5,10 @@ interface Props {
   project: Project;
   // Heading level depends on the page: h3 under a section h2 (home), h2 on /proyectos
   headingLevel?: "h2" | "h3";
+  // Cards visible on load: lazy images there would delay LCP
+  eager?: boolean;
 }
-const { project, headingLevel = "h3" } = Astro.props;
+const { project, headingLevel = "h3", eager = false } = Astro.props;
 const Heading = headingLevel;
 ---
 
@@ -15,9 +17,21 @@ const Heading = headingLevel;
   data-spotlight
   data-categories={project.categories.join(",")}
 >
-  <!-- Decorative thumbnail; emoji scales/tilts on card hover (global.css .thumb) -->
-  <div class="thumb grid h-28 place-items-center overflow-hidden rounded-xl border border-[var(--border)] text-5xl" aria-hidden="true">
-    <span class="thumb-emoji drop-shadow-md">{project.emoji}</span>
+  <!-- Decorative thumbnail: real screenshot, or emoji that scales/tilts on hover (global.css .thumb) -->
+  <div class="thumb grid h-40 place-items-center overflow-hidden rounded-xl border border-[var(--border)] text-5xl" aria-hidden="true">
+    {project.image ? (
+      <img
+        src={project.image}
+        alt=""
+        width="800"
+        height="450"
+        loading={eager ? "eager" : "lazy"}
+        decoding="async"
+        class="h-full w-full object-cover"
+      />
+    ) : (
+      <span class="thumb-emoji drop-shadow-md">{project.emoji}</span>
+    )}
   </div>
   <Heading class="font-display text-[16px] font-bold transition-colors group-hover:text-[var(--accent)]">{project.name}</Heading>
   <p class="text-[13.5px] leading-relaxed text-[var(--text-soft)]">{project.description}</p>

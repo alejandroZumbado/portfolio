@@ -4,7 +4,7 @@
 Poás, Alajuela, Costa Rica | +506 6022-1640 | aazv.ale@gmail.com | github.com/alejandroZumbado | linkedin.com/in/alejandro-zumbado-4124661ab
 
 ## Sobre mí
-Soy desarrollador autodidacta, con más de 4 años construyendo sitios web, aplicaciones y videojuegos para empresas y proyectos propios. Actualmente trabajo en un estudio de desarrollo que recibe proyectos de distintas empresas, creando desde simuladores de entrenamiento hasta personajes virtuales con inteligencia artificial. Además, en mi tiempo propio, he creado un sitio de noticias que se actualiza solo todos los días y varios videojuegos que la gente puede jugar hoy en internet. Soy una persona que aprende rápido, se adapta a equipos y clientes distintos, y le gusta terminar lo que empieza.
+Soy desarrollador autodidacta, con más de 4 años construyendo sitios web, aplicaciones y videojuegos para empresas y proyectos propios. Actualmente trabajo en un estudio de desarrollo que recibe proyectos de distintas empresas, creando desde simuladores de entrenamiento hasta personajes virtuales con inteligencia artificial. Además, en mi tiempo propio, he creado un sitio de noticias que investiga y redacta con inteligencia artificial y varios videojuegos que la gente puede jugar hoy en internet. Soy una persona que aprende rápido, se adapta a equipos y clientes distintos, y le gusta terminar lo que empieza.
 
 ## Áreas de trabajo
 - **Desarrollo web:** Sitios y aplicaciones para navegador, Interfaces claras y fáciles de usar, Trabajo con equipos de diseño
@@ -36,8 +36,8 @@ _Estudio que recibe proyectos de distintas empresas para desarrollarlos con su e
 - He trabajado con distintos clientes en proyectos web, adaptándome a lo que cada uno necesitaba y a plazos cortos.
 
 ## Proyectos personales destacados
-**NewsPulse (newspulse.dev) — proyecto propio** _(Jun. 2026 — Actualidad)_
-_Sitio de noticias que se escribe y publica solo, todos los días_
+**NewsPulse (newspulse.dev) — proyecto propio** _(2026)_
+_Sitio de noticias redactado con inteligencia artificial_
 - Construí un sistema que busca noticias reales, las redacta con ayuda de inteligencia artificial en 4 idiomas, verifica que la información sea correcta, y las publica automáticamente sin que nadie tenga que hacerlo a mano.
 
 **Videojuegos publicados — proyectos propios** _(2025 — Actualidad)_

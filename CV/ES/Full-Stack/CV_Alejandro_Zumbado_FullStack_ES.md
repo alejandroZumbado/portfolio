@@ -7,9 +7,9 @@ Poás, Alajuela, Costa Rica | +506 6022-1640 | aazv.ale@gmail.com | github.com/a
 Desarrollador autodidacta con más de 4 años de experiencia construyendo productos web de extremo a extremo: frontend en React/Next.js, backend en Django/Node.js, APIs REST e integraciones con IA (LLMs). Actualmente en Opal Interactive, desarrollando proyectos para distintos clientes (simuladores XR, apps de kiosco/AR, avatares con IA). En paralelo, diseño y publico mis propios productos — un pipeline de contenido automatizado con IA (newspulse.dev) y videojuegos multijugador publicados en WebGL — cubriendo diseño, desarrollo, despliegue (CI/CD) y mantenimiento.
 
 ## Habilidades
-- **Lenguajes:** JavaScript, TypeScript, Python, C#
-- **Frontend:** React, Next.js, Astro, Three.js / WebGL, HTML, CSS
-- **Backend:** Node.js, Express, NestJS, Django, REST APIs
+- **Lenguajes:** JavaScript, TypeScript, Python, C#, PHP, SQL
+- **Frontend:** React, Next.js, Astro, Three.js / WebGL, HTML, CSS, Vue.js, Tailwind CSS
+- **Backend:** Node.js, Express, NestJS, Django, REST APIs, FastAPI, Laravel, Supabase (PostgreSQL)
 - **IA / Datos:** Integración de LLMs (Gemini), pipelines RAG, automatización de contenido
 - **DevOps:** Git/GitHub, GitHub Actions (CI/CD), Vercel, Firebase, pnpm workspaces
 
@@ -41,10 +41,10 @@ _Múltiples clientes y proyectos_
 - Colaboración con equipos multifuncionales para mejorar rendimiento y capacidad de respuesta de la UI.
 
 ## Proyectos Propios
-**NewsPulse — producto propio — newspulse.dev** _(Jun. 2026 — Actualidad)_
-_Pipeline de noticias 100% autónomo, generado por IA_
+**NewsPulse — producto propio — newspulse.dev** _(2026)_
+_Pipeline de noticias automatizado con IA_
 - Pipeline en Python que investiga noticias vía RSS, redacta artículos en 4 idiomas con un LLM y verifica los hechos contra las fuentes originales antes de publicar.
-- Frontend estático con Astro + Tailwind, desplegado en Vercel; publicación automática por cron de GitHub Actions sin intervención humana.
+- Frontend estático con Astro + Tailwind, desplegado en Vercel; publicación automatizada con cron de GitHub Actions.
 
 **Tinted Showdown — juego propio — publicado** _(2025 — Actualidad)_
 _Multijugador 2–4 jugadores, PC / Android / WebGL_

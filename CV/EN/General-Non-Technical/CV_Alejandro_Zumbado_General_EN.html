@@ -137,8 +137,14 @@ ul.bullets li { font-size: 13px; line-height: 1.5; margin-bottom: 3px; }
 }
 
 @media print {
-  body { background: var(--bg); }
-  .page { box-shadow: none; margin: 0; max-width: 100%; padding: 26px 34px; }
+  html, body { background: var(--bg); }
+  /* No vertical padding: @page already adds margin, and the extra height spilled into a blank last page */
+  .page { box-shadow: none; margin: 0; max-width: 100%; padding: 0 34px; }
+  /* Tighter than screen so the longest CVs fit in 2 pages */
+  section { margin-bottom: 12px; }
+  .entry { margin-bottom: 9px; }
+  ul.bullets li { line-height: 1.4; margin-bottom: 2px; }
+  .two-col section { margin-bottom: 0; }
   @page { margin: 12mm; }
 }
 </style>
@@ -156,7 +162,7 @@ ul.bullets li { font-size: 13px; line-height: 1.5; margin-bottom: 3px; }
 
   <section>
     <h2>About Me</h2>
-    <p class="summary">I'm a self-taught developer with over 4 years building websites, apps, and video games for companies and my own projects. I currently work at a development studio that takes on projects from different companies, building everything from training simulators to AI-powered virtual characters. In my own time, I've also built a news site that updates itself every day and several video games that anyone can play online today. I learn quickly, adapt well to different teams and clients, and I like finishing what I start.</p>
+    <p class="summary">I'm a self-taught developer with over 4 years building websites, apps, and video games for companies and my own projects. I currently work at a development studio that takes on projects from different companies, building everything from training simulators to AI-powered virtual characters. In my own time, I've also built a news site that researches and writes with AI and several video games that anyone can play online today. I learn quickly, adapt well to different teams and clients, and I like finishing what I start.</p>
   </section>
 
   <section>
@@ -231,9 +237,9 @@ ul.bullets li { font-size: 13px; line-height: 1.5; margin-bottom: 3px; }
     <div class="entry">
       <div class="entry-head">
         <span class="role-co">NewsPulse (newspulse.dev) — personal project</span>
-        <span class="dates">Jun 2026 — Present</span>
+        <span class="dates">2026</span>
       </div>
-      <div class="sub">A news site that writes and publishes itself, every day</div>
+      <div class="sub">A news site written with AI</div>
       <ul class="bullets"><li>Built a system that finds real news, writes it up with the help of artificial intelligence in 4 languages, checks that the information is accurate, and publishes it automatically without anyone doing it by hand.</li></ul>
     </div>
     <div class="entry">

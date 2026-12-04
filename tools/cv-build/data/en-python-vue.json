@@ -17,13 +17,15 @@
     "education": "Education",
     "languages": "Languages"
   },
-  "summary": "Self-taught developer with 4+ years building end-to-end web products. Backend work in Python (FastAPI, Django) and Node.js; frontends in Vue.js, React and Next.js; REST APIs and LLM integrations. Currently at Opal Interactive, building projects for various clients, including a FastAPI AI microservice for a SaaS platform. In parallel, I ship my own products — an autonomous Python content pipeline (newspulse.dev) running on GitHub Actions and Vercel, and published multiplayer WebGL games — owning design, development, CI/CD and maintenance.",
+  "summary": "Self-taught developer with 4+ years building end-to-end web products. Backend work in Python (FastAPI, Django) and Node.js; frontends in Vue.js, React and Next.js; REST APIs and LLM integrations. Currently at Opal Interactive, building projects for various clients, including a FastAPI AI microservice for a SaaS platform. In parallel, I ship my own products — an automated Python content pipeline (newspulse.dev) built on GitHub Actions and Vercel, and published multiplayer WebGL games — owning design, development, CI/CD and maintenance.",
   "skills": {
     "Languages": [
       "Python",
       "JavaScript",
       "TypeScript",
-      "C#"
+      "C#",
+      "PHP",
+      "SQL"
     ],
     "Backend": [
       "FastAPI",
@@ -31,7 +33,9 @@
       "Node.js",
       "Express",
       "NestJS",
-      "REST APIs"
+      "REST APIs",
+      "Laravel",
+      "Supabase (PostgreSQL)"
     ],
     "Frontend": [
       "Vue.js",
@@ -39,7 +43,8 @@
       "Next.js",
       "Astro",
       "HTML",
-      "CSS"
+      "CSS",
+      "Tailwind CSS"
     ],
     "AI / Data": [
       "LLM integration (Gemini)",
@@ -110,11 +115,20 @@
     {
       "role": "NewsPulse",
       "company": "personal product — newspulse.dev",
-      "dates": "Jun 2026 — Present",
-      "sub": "Fully autonomous, AI-generated news pipeline",
+      "dates": "2026",
+      "sub": "AI-automated news pipeline",
       "bullets": [
         "Python pipeline that researches news via RSS, writes articles in 4 languages with an LLM, and fact-checks them against source material before publishing.",
-        "Static frontend built with Astro + Tailwind, deployed on Vercel; publishing runs automatically on a GitHub Actions cron with no human in the loop."
+        "Static frontend built with Astro + Tailwind, deployed on Vercel; publishing automated with a GitHub Actions cron."
+      ]
+    },
+    {
+      "role": "CannonsLevelGen",
+      "company": "personal AI product",
+      "dates": "Aug 2026 — Present",
+      "sub": "Self-play game AI in Python",
+      "bullets": [
+        "Python system that learns to play Cannons through self-play and uses what it learns to design new levels, running on GitHub Actions."
       ]
     },
     {

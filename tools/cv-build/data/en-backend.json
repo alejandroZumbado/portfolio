@@ -17,7 +17,7 @@
     "education": "Education",
     "languages": "Languages"
   },
-  "summary": "Self-taught developer with experience in Django and Node.js building REST APIs, integrations, and server-side logic for web and VR products. Currently at Opal Interactive, contributing to Startus's NestJS backend and the server logic for an AI avatar. In parallel, I design and operate my own backend systems in production: an AI content pipeline that runs with zero human intervention, and multiplayer networking layers for games (Unity Netcode + Relay).",
+  "summary": "Self-taught developer with experience in Django and Node.js building REST APIs, integrations, and server-side logic for web and VR products. Currently at Opal Interactive, contributing to Startus's NestJS backend and the server logic for an AI avatar. In parallel, I design my own backend systems: an end-to-end AI content pipeline, and multiplayer networking layers for games (Unity Netcode + Relay).",
   "skills": {
     "Backend": [
       "Django",
@@ -25,7 +25,11 @@
       "Express",
       "NestJS",
       "REST APIs",
-      "Python"
+      "Python",
+      "FastAPI",
+      "Laravel / PHP",
+      "Supabase (PostgreSQL)",
+      "SQL"
     ],
     "Data / AI": [
       "LLM integration",
@@ -98,11 +102,20 @@
     {
       "role": "NewsPulse",
       "company": "personal product — newspulse.dev",
-      "dates": "Jun 2026 — Present",
-      "sub": "Fully autonomous Python backend pipeline",
+      "dates": "2026",
+      "sub": "Automated Python backend pipeline",
       "bullets": [
-        "Python orchestration (research → LLM writing → fact-check → publish) run on a GitHub Actions cron with no human in the loop.",
+        "Python orchestration (research → LLM writing → fact-check → publish) which ran on a GitHub Actions cron with no human in the loop.",
         "Published as static JSON consumed by the frontend, with deploys triggered on every push."
+      ]
+    },
+    {
+      "role": "CannonsLevelGen",
+      "company": "personal AI product",
+      "dates": "Aug 2026 — Present",
+      "sub": "Self-play game AI in Python",
+      "bullets": [
+        "Python system that learns to play Cannons through self-play and uses what it learns to design new levels, running on GitHub Actions."
       ]
     },
     {

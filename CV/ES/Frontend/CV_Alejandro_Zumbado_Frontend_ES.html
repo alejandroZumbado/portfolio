@@ -137,8 +137,14 @@ ul.bullets li { font-size: 13px; line-height: 1.5; margin-bottom: 3px; }
 }
 
 @media print {
-  body { background: var(--bg); }
-  .page { box-shadow: none; margin: 0; max-width: 100%; padding: 26px 34px; }
+  html, body { background: var(--bg); }
+  /* No vertical padding: @page already adds margin, and the extra height spilled into a blank last page */
+  .page { box-shadow: none; margin: 0; max-width: 100%; padding: 0 34px; }
+  /* Tighter than screen so the longest CVs fit in 2 pages */
+  section { margin-bottom: 12px; }
+  .entry { margin-bottom: 9px; }
+  ul.bullets li { line-height: 1.4; margin-bottom: 2px; }
+  .two-col section { margin-bottom: 0; }
   @page { margin: 12mm; }
 }
 </style>
@@ -164,7 +170,7 @@ ul.bullets li { font-size: 13px; line-height: 1.5; margin-bottom: 3px; }
     <div class="skills-grid">
       <div class="skill-group">
         <b>Frontend</b>
-        <div class="chip-row"><span class="chip">React</span><span class="chip">Next.js</span><span class="chip">Astro</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">TypeScript</span><span class="chip">JavaScript</span></div>
+        <div class="chip-row"><span class="chip">React</span><span class="chip">Next.js</span><span class="chip">Astro</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">TypeScript</span><span class="chip">JavaScript</span><span class="chip">Vue.js</span><span class="chip">Tailwind CSS</span></div>
       </div>
       <div class="skill-group">
         <b>Gráficos / 3D</b>
@@ -231,10 +237,10 @@ ul.bullets li { font-size: 13px; line-height: 1.5; margin-bottom: 3px; }
     <div class="entry">
       <div class="entry-head">
         <span class="role-co">NewsPulse — producto propio — newspulse.dev</span>
-        <span class="dates">Jun. 2026 — Actualidad</span>
+        <span class="dates">2026</span>
       </div>
       <div class="sub">Frontend estático de alto rendimiento</div>
-      <ul class="bullets"><li>Sitio construido con Astro + Tailwind CSS, optimizado para carga rápida y SEO, con contenido en 4 idiomas.</li><li>Despliegue continuo en Vercel disparado por cada publicación automática del pipeline de contenido.</li></ul>
+      <ul class="bullets"><li>Sitio construido con Astro + Tailwind CSS, optimizado para carga rápida y SEO, con contenido en 4 idiomas.</li><li>Despliegue continuo en Vercel, disparado por cada publicación del pipeline de contenido.</li></ul>
     </div>
     <div class="entry">
       <div class="entry-head">

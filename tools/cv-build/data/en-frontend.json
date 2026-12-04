@@ -26,7 +26,9 @@
       "HTML",
       "CSS",
       "TypeScript",
-      "JavaScript"
+      "JavaScript",
+      "Vue.js",
+      "Tailwind CSS"
     ],
     "Graphics / 3D": [
       "Three.js",
@@ -103,7 +105,7 @@
     {
       "role": "NewsPulse",
       "company": "personal product — newspulse.dev",
-      "dates": "Jun 2026 — Present",
+      "dates": "2026",
       "sub": "High-performance static frontend",
       "bullets": [
         "Site built with Astro + Tailwind CSS, optimized for fast loads and SEO, with content in 4 languages.",

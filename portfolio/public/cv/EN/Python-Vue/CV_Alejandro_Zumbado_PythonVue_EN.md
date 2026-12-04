@@ -4,12 +4,12 @@
 Poás, Alajuela, Costa Rica | +506 6022-1640 | aazv.ale@gmail.com | github.com/alejandroZumbado | linkedin.com/in/alejandro-zumbado-4124661ab
 
 ## Summary
-Self-taught developer with 4+ years building end-to-end web products. Backend work in Python (FastAPI, Django) and Node.js; frontends in Vue.js, React and Next.js; REST APIs and LLM integrations. Currently at Opal Interactive, building projects for various clients, including a FastAPI AI microservice for a SaaS platform. In parallel, I ship my own products — an autonomous Python content pipeline (newspulse.dev) running on GitHub Actions and Vercel, and published multiplayer WebGL games — owning design, development, CI/CD and maintenance.
+Self-taught developer with 4+ years building end-to-end web products. Backend work in Python (FastAPI, Django) and Node.js; frontends in Vue.js, React and Next.js; REST APIs and LLM integrations. Currently at Opal Interactive, building projects for various clients, including a FastAPI AI microservice for a SaaS platform. In parallel, I ship my own products — an automated Python content pipeline (newspulse.dev) built on GitHub Actions and Vercel, and published multiplayer WebGL games — owning design, development, CI/CD and maintenance.
 
 ## Skills
-- **Languages:** Python, JavaScript, TypeScript, C#
-- **Backend:** FastAPI, Django, Node.js, Express, NestJS, REST APIs
-- **Frontend:** Vue.js, React, Next.js, Astro, HTML, CSS
+- **Languages:** Python, JavaScript, TypeScript, C#, PHP, SQL
+- **Backend:** FastAPI, Django, Node.js, Express, NestJS, REST APIs, Laravel, Supabase (PostgreSQL)
+- **Frontend:** Vue.js, React, Next.js, Astro, HTML, CSS, Tailwind CSS
 - **AI / Data:** LLM integration (Gemini), RAG pipelines, content automation
 - **DevOps:** Git/GitHub, GitHub Actions (CI/CD), Vercel, Firebase
 
@@ -41,10 +41,14 @@ _Multiple clients and projects_
 - Collaborated with cross-functional teams to improve UI performance and responsiveness.
 
 ## Independent Projects
-**NewsPulse — personal product — newspulse.dev** _(Jun 2026 — Present)_
-_Fully autonomous, AI-generated news pipeline_
+**NewsPulse — personal product — newspulse.dev** _(2026)_
+_AI-automated news pipeline_
 - Python pipeline that researches news via RSS, writes articles in 4 languages with an LLM, and fact-checks them against source material before publishing.
-- Static frontend built with Astro + Tailwind, deployed on Vercel; publishing runs automatically on a GitHub Actions cron with no human in the loop.
+- Static frontend built with Astro + Tailwind, deployed on Vercel; publishing automated with a GitHub Actions cron.
+
+**CannonsLevelGen — personal AI product** _(Aug 2026 — Present)_
+_Self-play game AI in Python_
+- Python system that learns to play Cannons through self-play and uses what it learns to design new levels, running on GitHub Actions.
 
 **Tinted Showdown — personal game — published** _(2025 — Present)_
 _2–4 player multiplayer, PC / Android / WebGL_

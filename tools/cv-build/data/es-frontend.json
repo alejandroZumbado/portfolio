@@ -26,7 +26,9 @@
       "HTML",
       "CSS",
       "TypeScript",
-      "JavaScript"
+      "JavaScript",
+      "Vue.js",
+      "Tailwind CSS"
     ],
     "Gráficos / 3D": [
       "Three.js",
@@ -103,11 +105,11 @@
     {
       "role": "NewsPulse",
       "company": "producto propio — newspulse.dev",
-      "dates": "Jun. 2026 — Actualidad",
+      "dates": "2026",
       "sub": "Frontend estático de alto rendimiento",
       "bullets": [
         "Sitio construido con Astro + Tailwind CSS, optimizado para carga rápida y SEO, con contenido en 4 idiomas.",
-        "Despliegue continuo en Vercel disparado por cada publicación automática del pipeline de contenido."
+        "Despliegue continuo en Vercel, disparado por cada publicación del pipeline de contenido."
       ]
     },
     {

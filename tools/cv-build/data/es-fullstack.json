@@ -23,7 +23,9 @@
       "JavaScript",
       "TypeScript",
       "Python",
-      "C#"
+      "C#",
+      "PHP",
+      "SQL"
     ],
     "Frontend": [
       "React",
@@ -31,14 +33,19 @@
       "Astro",
       "Three.js / WebGL",
       "HTML",
-      "CSS"
+      "CSS",
+      "Vue.js",
+      "Tailwind CSS"
     ],
     "Backend": [
       "Node.js",
       "Express",
       "NestJS",
       "Django",
-      "REST APIs"
+      "REST APIs",
+      "FastAPI",
+      "Laravel",
+      "Supabase (PostgreSQL)"
     ],
     "IA / Datos": [
       "Integración de LLMs (Gemini)",
@@ -110,11 +117,11 @@
     {
       "role": "NewsPulse",
       "company": "producto propio — newspulse.dev",
-      "dates": "Jun. 2026 — Actualidad",
-      "sub": "Pipeline de noticias 100% autónomo, generado por IA",
+      "dates": "2026",
+      "sub": "Pipeline de noticias automatizado con IA",
       "bullets": [
         "Pipeline en Python que investiga noticias vía RSS, redacta artículos en 4 idiomas con un LLM y verifica los hechos contra las fuentes originales antes de publicar.",
-        "Frontend estático con Astro + Tailwind, desplegado en Vercel; publicación automática por cron de GitHub Actions sin intervención humana."
+        "Frontend estático con Astro + Tailwind, desplegado en Vercel; publicación automatizada con cron de GitHub Actions."
       ]
     },
     {

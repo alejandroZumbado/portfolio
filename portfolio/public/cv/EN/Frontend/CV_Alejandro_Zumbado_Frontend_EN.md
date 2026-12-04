@@ -7,7 +7,7 @@ Poás, Alajuela, Costa Rica | +506 6022-1640 | aazv.ale@gmail.com | github.com/a
 Self-taught developer specialized in React interfaces and interactive 3D/WebGL experiences. 4+ years building responsive UIs, reusable components, and immersive experiences (web VR, real-time interactive avatars). Currently at Opal Interactive, building the interface for an AI avatar and kiosk/AR apps for studio clients. Careful about performance and visual consistency across browsers and devices.
 
 ## Skills
-- **Frontend:** React, Next.js, Astro, HTML, CSS, TypeScript, JavaScript
+- **Frontend:** React, Next.js, Astro, HTML, CSS, TypeScript, JavaScript, Vue.js, Tailwind CSS
 - **Graphics / 3D:** Three.js, WebGL, A-Frame.js (web VR), Shaders (Shader Graph)
 - **UI / UX:** Responsive design, Reusable components, Basic accessibility, Performance optimization
 - **Tooling:** Vite, Git/GitHub, Vitest, ESLint / Prettier
@@ -39,7 +39,7 @@ _Multiple clients and projects_
 - Improved UI performance and responsiveness.
 
 ## Independent Projects
-**NewsPulse — personal product — newspulse.dev** _(Jun 2026 — Present)_
+**NewsPulse — personal product — newspulse.dev** _(2026)_
 _High-performance static frontend_
 - Site built with Astro + Tailwind CSS, optimized for fast loads and SEO, with content in 4 languages.
 - Continuous deployment to Vercel triggered by every automated content publish.

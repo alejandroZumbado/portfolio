@@ -4,7 +4,7 @@
 Poás, Alajuela, Costa Rica | +506 6022-1640 | aazv.ale@gmail.com | github.com/alejandroZumbado | linkedin.com/in/alejandro-zumbado-4124661ab
 
 ## About Me
-I'm a self-taught developer with over 4 years building websites, apps, and video games for companies and my own projects. I currently work at a development studio that takes on projects from different companies, building everything from training simulators to AI-powered virtual characters. In my own time, I've also built a news site that updates itself every day and several video games that anyone can play online today. I learn quickly, adapt well to different teams and clients, and I like finishing what I start.
+I'm a self-taught developer with over 4 years building websites, apps, and video games for companies and my own projects. I currently work at a development studio that takes on projects from different companies, building everything from training simulators to AI-powered virtual characters. In my own time, I've also built a news site that researches and writes with AI and several video games that anyone can play online today. I learn quickly, adapt well to different teams and clients, and I like finishing what I start.
 
 ## Areas of Work
 - **Web development:** Websites and browser applications, Clear, easy-to-use interfaces, Working with design teams
@@ -36,8 +36,8 @@ _A studio that takes on projects from different companies to build with its team
 - Worked with different clients on web projects, adapting to each one's needs and short deadlines.
 
 ## Featured Personal Projects
-**NewsPulse (newspulse.dev) — personal project** _(Jun 2026 — Present)_
-_A news site that writes and publishes itself, every day_
+**NewsPulse (newspulse.dev) — personal project** _(2026)_
+_A news site written with AI_
 - Built a system that finds real news, writes it up with the help of artificial intelligence in 4 languages, checks that the information is accurate, and publishes it automatically without anyone doing it by hand.
 
 **Published video games — personal projects** _(2025 — Present)_

@@ -63,6 +63,8 @@ export const projectCategories: { id: ProjectCategory | "all"; label: string }[]
 export interface Project {
   name: string;
   emoji: string;
+  /** Real screenshot in public/projects/ (800x450 webp); falls back to the emoji. */
+  image?: string;
   description: string;
   tech: string[];
   categories: ProjectCategory[];
@@ -80,7 +82,7 @@ export const projects: Project[] = [
     name: "NewsPulse",
     emoji: "📰",
     description:
-      "Sitio de noticias 100% autónomo: un pipeline en Python investiga, redacta con IA en 4 idiomas, verifica los hechos y publica sin intervención humana.",
+      "Sitio de noticias hecho con IA: un pipeline en Python investiga, redacta en 4 idiomas, verifica los hechos y publica. Automatización en pausa desde agosto de 2026.",
     tech: ["Python", "LLM", "Astro", "Tailwind", "GitHub Actions", "Vercel"],
     categories: ["fullstack", "ai"],
     demo: "https://newspulse.dev",
@@ -99,6 +101,7 @@ export const projects: Project[] = [
   {
     name: "Tinted Showdown",
     emoji: "🎮",
+    image: "/projects/tinted-showdown.webp",
     description:
       "Juego multijugador 2–4 jugadores publicado en WebGL. Netcode for GameObjects + Unity Relay, con varios bugs reales de producción resueltos.",
     tech: ["Unity 6000", "C#", "Netcode", "Unity Relay", "WebGL"],
@@ -120,6 +123,7 @@ export const projects: Project[] = [
   {
     name: "Cannons",
     emoji: "🏰",
+    image: "/projects/cannons.webp",
     description:
       "Tower-defense en Unity con progresión de hasta 500 niveles y herramientas propias de editor para generación de niveles. PC y Android.",
     tech: ["Unity", "C#", "Android"],
@@ -143,7 +147,7 @@ export const projects: Project[] = [
     description: "Battle royale en Unity con backend propio en Heroku y multijugador vía Photon. Build jugable en WebGL.",
     tech: ["Unity", "C#", "Photon", "Heroku", "WebGL"],
     categories: ["games"],
-    demo: null,
+    demo: "https://alejandrozumbado.github.io/one-way-build/",
     repo: "https://github.com/JZ1999/One-Way-Royale",
   },
   {
@@ -169,6 +173,7 @@ export const projects: Project[] = [
   {
     name: "Giz (WOW Emotions)",
     emoji: "🌿",
+    image: "/projects/giz.webp",
     description:
       "Experiencia web VR inmersiva de fauna y flora con más de 5 niveles, desarrollada para WOW Emotions.",
     tech: ["A-Frame.js", "WebXR", "Shaders"],
@@ -214,7 +219,7 @@ export const experience: TimelineEntry[] = [
     dates: "2025 — Actualidad",
     sub: "Diseño, desarrollo, despliegue y mantenimiento de proyectos propios",
     bullets: [
-      "Construí y publiqué NewsPulse: pipeline de noticias con IA 100% autónomo, en producción en newspulse.dev.",
+      "Construí y publiqué NewsPulse: pipeline de noticias automatizado con IA, en línea en newspulse.dev.",
       "Publiqué varios videojuegos multijugador en WebGL/Android (Tinted Showdown, Cannons, One-Way Royale) y desarrollo QuickLobby, un paquete de networking para Unity de próximo lanzamiento.",
     ],
   },

@@ -4,10 +4,10 @@
 Poás, Alajuela, Costa Rica | +506 6022-1640 | aazv.ale@gmail.com | github.com/alejandroZumbado | linkedin.com/in/alejandro-zumbado-4124661ab
 
 ## Summary
-Self-taught developer with experience in Django and Node.js building REST APIs, integrations, and server-side logic for web and VR products. Currently at Opal Interactive, contributing to Startus's NestJS backend and the server logic for an AI avatar. In parallel, I design and operate my own backend systems in production: an AI content pipeline that runs with zero human intervention, and multiplayer networking layers for games (Unity Netcode + Relay).
+Self-taught developer with experience in Django and Node.js building REST APIs, integrations, and server-side logic for web and VR products. Currently at Opal Interactive, contributing to Startus's NestJS backend and the server logic for an AI avatar. In parallel, I design my own backend systems: an end-to-end AI content pipeline, and multiplayer networking layers for games (Unity Netcode + Relay).
 
 ## Skills
-- **Backend:** Django, Node.js, Express, NestJS, REST APIs, Python
+- **Backend:** Django, Node.js, Express, NestJS, REST APIs, Python, FastAPI, Laravel / PHP, Supabase (PostgreSQL), SQL
 - **Data / AI:** LLM integration, RAG pipelines, data processing and validation (automated fact-checking)
 - **Infrastructure:** GitHub Actions (CI/CD), Vercel, Firebase, cron jobs / automation
 - **Networking (games):** Unity Netcode for GameObjects, Unity Relay, client-server architecture for WebGL
@@ -37,10 +37,14 @@ _API integrations for various clients_
 - Integrated frontend applications with third-party REST APIs under varying requirements and deadlines.
 
 ## Independent Projects
-**NewsPulse — personal product — newspulse.dev** _(Jun 2026 — Present)_
-_Fully autonomous Python backend pipeline_
-- Python orchestration (research → LLM writing → fact-check → publish) run on a GitHub Actions cron with no human in the loop.
+**NewsPulse — personal product — newspulse.dev** _(2026)_
+_Automated Python backend pipeline_
+- Python orchestration (research → LLM writing → fact-check → publish) which ran on a GitHub Actions cron with no human in the loop.
 - Published as static JSON consumed by the frontend, with deploys triggered on every push.
+
+**CannonsLevelGen — personal AI product** _(Aug 2026 — Present)_
+_Self-play game AI in Python_
+- Python system that learns to play Cannons through self-play and uses what it learns to design new levels, running on GitHub Actions.
 
 **QuickLobby — Netcode Relay Kit — personal product — in development** _(Jul 2026 — Present)_
 _Extracted, packaged multiplayer networking layer_

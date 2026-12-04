@@ -17,7 +17,7 @@
     "education": "Educación",
     "languages": "Idiomas"
   },
-  "summary": "Desarrollador autodidacta con experiencia en Django y Node.js construyendo APIs REST, integraciones y lógica de servidor para productos web y VR. Actualmente en Opal Interactive, donde contribuyo al backend NestJS de Startus y a la lógica de servidor de un avatar con IA. En paralelo, diseño y opero sistemas backend propios en producción: un pipeline de generación de contenido con IA que corre sin intervención humana, y capas de networking multijugador para videojuegos (Unity Netcode + Relay).",
+  "summary": "Desarrollador autodidacta con experiencia en Django y Node.js construyendo APIs REST, integraciones y lógica de servidor para productos web y VR. Actualmente en Opal Interactive, donde contribuyo al backend NestJS de Startus y a la lógica de servidor de un avatar con IA. En paralelo, diseño sistemas backend propios: un pipeline de generación de contenido con IA de extremo a extremo, y capas de networking multijugador para videojuegos (Unity Netcode + Relay).",
   "skills": {
     "Backend": [
       "Django",
@@ -25,7 +25,11 @@
       "Express",
       "NestJS",
       "REST APIs",
-      "Python"
+      "Python",
+      "FastAPI",
+      "Laravel / PHP",
+      "Supabase (PostgreSQL)",
+      "SQL"
     ],
     "Datos / IA": [
       "Integración de LLMs",
@@ -98,11 +102,20 @@
     {
       "role": "NewsPulse",
       "company": "producto propio — newspulse.dev",
-      "dates": "Jun. 2026 — Actualidad",
-      "sub": "Pipeline backend 100% autónomo en Python",
+      "dates": "2026",
+      "sub": "Pipeline backend automatizado en Python",
       "bullets": [
-        "Orquestación en Python (investigación → redacción con LLM → verificación de hechos → publicación) ejecutada por cron en GitHub Actions, sin intervención humana.",
+        "Orquestación en Python (investigación → redacción con LLM → verificación de hechos → publicación) que se ejecutó por cron en GitHub Actions, sin intervención humana.",
         "Publicación como JSON estático consumido por el frontend, con despliegue disparado por cada push."
+      ]
+    },
+    {
+      "role": "CannonsLevelGen",
+      "company": "producto propio — IA",
+      "dates": "Ago. 2026 — Actualidad",
+      "sub": "IA de autojuego (self-play) en Python",
+      "bullets": [
+        "Sistema en Python que aprende a jugar Cannons por autojuego y usa lo aprendido para diseñar niveles nuevos, corriendo en GitHub Actions."
       ]
     },
     {

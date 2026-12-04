@@ -17,7 +17,7 @@
     "education": "Educación",
     "languages": "Idiomas"
   },
-  "summary": "Soy desarrollador autodidacta, con más de 4 años construyendo sitios web, aplicaciones y videojuegos para empresas y proyectos propios. Actualmente trabajo en un estudio de desarrollo que recibe proyectos de distintas empresas, creando desde simuladores de entrenamiento hasta personajes virtuales con inteligencia artificial. Además, en mi tiempo propio, he creado un sitio de noticias que se actualiza solo todos los días y varios videojuegos que la gente puede jugar hoy en internet. Soy una persona que aprende rápido, se adapta a equipos y clientes distintos, y le gusta terminar lo que empieza.",
+  "summary": "Soy desarrollador autodidacta, con más de 4 años construyendo sitios web, aplicaciones y videojuegos para empresas y proyectos propios. Actualmente trabajo en un estudio de desarrollo que recibe proyectos de distintas empresas, creando desde simuladores de entrenamiento hasta personajes virtuales con inteligencia artificial. Además, en mi tiempo propio, he creado un sitio de noticias que investiga y redacta con inteligencia artificial y varios videojuegos que la gente puede jugar hoy en internet. Soy una persona que aprende rápido, se adapta a equipos y clientes distintos, y le gusta terminar lo que empieza.",
   "skills": {
     "Desarrollo web": [
       "Sitios y aplicaciones para navegador",
@@ -92,8 +92,8 @@
     {
       "role": "NewsPulse (newspulse.dev)",
       "company": "proyecto propio",
-      "dates": "Jun. 2026 — Actualidad",
-      "sub": "Sitio de noticias que se escribe y publica solo, todos los días",
+      "dates": "2026",
+      "sub": "Sitio de noticias redactado con inteligencia artificial",
       "bullets": [
         "Construí un sistema que busca noticias reales, las redacta con ayuda de inteligencia artificial en 4 idiomas, verifica que la información sea correcta, y las publica automáticamente sin que nadie tenga que hacerlo a mano."
       ]

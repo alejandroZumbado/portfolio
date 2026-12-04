@@ -137,8 +137,14 @@ ul.bullets li { font-size: 13px; line-height: 1.5; margin-bottom: 3px; }
 }
 
 @media print {
-  body { background: var(--bg); }
-  .page { box-shadow: none; margin: 0; max-width: 100%; padding: 26px 34px; }
+  html, body { background: var(--bg); }
+  /* No vertical padding: @page already adds margin, and the extra height spilled into a blank last page */
+  .page { box-shadow: none; margin: 0; max-width: 100%; padding: 0 34px; }
+  /* Tighter than screen so the longest CVs fit in 2 pages */
+  section { margin-bottom: 12px; }
+  .entry { margin-bottom: 9px; }
+  ul.bullets li { line-height: 1.4; margin-bottom: 2px; }
+  .two-col section { margin-bottom: 0; }
   @page { margin: 12mm; }
 }
 </style>
@@ -156,7 +162,7 @@ ul.bullets li { font-size: 13px; line-height: 1.5; margin-bottom: 3px; }
 
   <section>
     <h2>Perfil</h2>
-    <p class="summary">Desarrollador autodidacta con experiencia en Django y Node.js construyendo APIs REST, integraciones y lógica de servidor para productos web y VR. Actualmente en Opal Interactive, donde contribuyo al backend NestJS de Startus y a la lógica de servidor de un avatar con IA. En paralelo, diseño y opero sistemas backend propios en producción: un pipeline de generación de contenido con IA que corre sin intervención humana, y capas de networking multijugador para videojuegos (Unity Netcode + Relay).</p>
+    <p class="summary">Desarrollador autodidacta con experiencia en Django y Node.js construyendo APIs REST, integraciones y lógica de servidor para productos web y VR. Actualmente en Opal Interactive, donde contribuyo al backend NestJS de Startus y a la lógica de servidor de un avatar con IA. En paralelo, diseño sistemas backend propios: un pipeline de generación de contenido con IA de extremo a extremo, y capas de networking multijugador para videojuegos (Unity Netcode + Relay).</p>
   </section>
 
   <section>
@@ -164,7 +170,7 @@ ul.bullets li { font-size: 13px; line-height: 1.5; margin-bottom: 3px; }
     <div class="skills-grid">
       <div class="skill-group">
         <b>Backend</b>
-        <div class="chip-row"><span class="chip">Django</span><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">NestJS</span><span class="chip">REST APIs</span><span class="chip">Python</span></div>
+        <div class="chip-row"><span class="chip">Django</span><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">NestJS</span><span class="chip">REST APIs</span><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">Laravel / PHP</span><span class="chip">Supabase (PostgreSQL)</span><span class="chip">SQL</span></div>
       </div>
       <div class="skill-group">
         <b>Datos / IA</b>
@@ -231,10 +237,18 @@ ul.bullets li { font-size: 13px; line-height: 1.5; margin-bottom: 3px; }
     <div class="entry">
       <div class="entry-head">
         <span class="role-co">NewsPulse — producto propio — newspulse.dev</span>
-        <span class="dates">Jun. 2026 — Actualidad</span>
+        <span class="dates">2026</span>
       </div>
-      <div class="sub">Pipeline backend 100% autónomo en Python</div>
-      <ul class="bullets"><li>Orquestación en Python (investigación → redacción con LLM → verificación de hechos → publicación) ejecutada por cron en GitHub Actions, sin intervención humana.</li><li>Publicación como JSON estático consumido por el frontend, con despliegue disparado por cada push.</li></ul>
+      <div class="sub">Pipeline backend automatizado en Python</div>
+      <ul class="bullets"><li>Orquestación en Python (investigación → redacción con LLM → verificación de hechos → publicación) que se ejecutó por cron en GitHub Actions, sin intervención humana.</li><li>Publicación como JSON estático consumido por el frontend, con despliegue disparado por cada push.</li></ul>
+    </div>
+    <div class="entry">
+      <div class="entry-head">
+        <span class="role-co">CannonsLevelGen — producto propio — IA</span>
+        <span class="dates">Ago. 2026 — Actualidad</span>
+      </div>
+      <div class="sub">IA de autojuego (self-play) en Python</div>
+      <ul class="bullets"><li>Sistema en Python que aprende a jugar Cannons por autojuego y usa lo aprendido para diseñar niveles nuevos, corriendo en GitHub Actions.</li></ul>
     </div>
     <div class="entry">
       <div class="entry-head">
