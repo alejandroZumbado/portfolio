@@ -35,7 +35,8 @@
       "HTML",
       "CSS",
       "Vue.js",
-      "Tailwind CSS"
+      "Tailwind CSS",
+      "Flutter (Dart)"
     ],
     "Backend": [
       "Node.js",
@@ -80,6 +81,7 @@
       "sub": "Multiple clients and projects",
       "bullets": [
         "Solucom — Remote Gate Access (2023): IoT access-control system with a Raspberry Pi (Python) as the physical controller, Vue.js frontend, and Laravel/PHP backend, synced over an API with a password database.",
+        "Soda Impresora Delta (2026): Flutter desktop app for a company cafeteria: logs purchases with a badge reader, tracks inventory and reports, and generates the payroll-deduction Excel; updates itself over the internet.",
         "Built applications and components with React: clean architecture, reusable components, responsive design.",
         "Integrated third-party APIs, fixed bugs, and improved performance under tight deadlines."
       ]
@@ -111,6 +113,12 @@
         "Developed and optimized web features with JavaScript and Django on legacy systems.",
         "Collaborated with cross-functional teams to improve UI performance and responsiveness."
       ]
+    },
+    {
+      "role": "Senior Python Developer",
+      "company": "Ready Games",
+      "dates": "2020",
+      "bullets": []
     }
   ],
   "projects": [
@@ -173,7 +181,7 @@
     },
     {
       "name": "English",
-      "level": "Intermediate"
+      "level": "Basic"
     }
   ]
 }

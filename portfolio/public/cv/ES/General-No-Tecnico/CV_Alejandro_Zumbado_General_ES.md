@@ -33,7 +33,10 @@ _Estudio que recibe proyectos de distintas empresas para desarrollarlos con su e
 
 **Desarrollador independiente (freelance) — Varios clientes** _(2021 — Actualidad)_
 - Para un cliente (Solucom), construí un sistema para abrir portones a distancia: una computadora pequeña (Raspberry Pi) conectada a internet que se comunica con una página web para controlar el acceso.
+- Para una empresa (Impresora Delta), creé el programa de su soda: los empleados pasan su carné, se anota lo que consumen y al final sale el reporte para rebajarlo de la planilla.
 - He trabajado con distintos clientes en proyectos web, adaptándome a lo que cada uno necesitaba y a plazos cortos.
+
+**Senior Python Developer — Ready Games** _(2020)_
 
 ## Proyectos personales destacados
 **NewsPulse (newspulse.dev) — proyecto propio** _(2026)_
@@ -53,4 +56,4 @@ _Sistema para recolectar opiniones de clientes_
 - **Bachillerato / Educación Secundaria** — Liceo San Rafael de Alajuela (2015)
 
 ## Idiomas
-Español (Nativo), Inglés (Intermedio)
+Español (Nativo), Inglés (Básico)

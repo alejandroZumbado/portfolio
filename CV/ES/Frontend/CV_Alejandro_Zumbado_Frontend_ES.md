@@ -7,7 +7,7 @@ Poás, Alajuela, Costa Rica | +506 6022-1640 | aazv.ale@gmail.com | github.com/a
 Desarrollador autodidacta especializado en interfaces web con React y experiencias interactivas 3D/WebGL. Más de 4 años construyendo UI responsivas, componentes reutilizables y experiencias inmersivas (VR web, avatares interactivos en tiempo real). Actualmente en Opal Interactive, construyendo la interfaz de un avatar con IA y apps de kiosco/AR para clientes del estudio. Cuidadoso con el rendimiento y la consistencia visual entre navegadores y dispositivos.
 
 ## Habilidades
-- **Frontend:** React, Next.js, Astro, HTML, CSS, TypeScript, JavaScript, Vue.js, Tailwind CSS
+- **Frontend:** React, Next.js, Astro, HTML, CSS, TypeScript, JavaScript, Vue.js, Tailwind CSS, Flutter (Dart)
 - **Gráficos / 3D:** Three.js, WebGL, A-Frame.js (VR web), Shaders (Shader Graph)
 - **UI / UX:** Diseño responsivo, Componentes reutilizables, Accesibilidad básica, Optimización de rendimiento
 - **Herramientas:** Vite, Git/GitHub, Vitest, ESLint / Prettier
@@ -22,6 +22,7 @@ _Estudio que recibe proyectos de distintas empresas y los reparte entre su equip
 **Desarrollador React / Frontend — Freelance — proyectos independientes** _(2021 — Actualidad)_
 _Múltiples clientes y proyectos_
 - Solucom — Apertura Remota (2023): sistema de control de acceso IoT con Raspberry Pi (Python) para el dispositivo físico, frontend en Vue.js y backend en Laravel/PHP, sincronizado por API con una base de datos de contraseñas.
+- Soda Impresora Delta (2026): app de escritorio en Flutter para la soda de una empresa: registra consumos con lector de carné, inventario y reportes, y genera el Excel de rebajo de planilla; se actualiza por internet.
 - Desarrollo de múltiples aplicaciones y componentes con React.js: arquitectura limpia, componentes reutilizables, diseño responsivo.
 - Implementación de UI, integración con APIs, corrección de errores y mejoras de rendimiento bajo plazos ajustados.
 
@@ -37,6 +38,8 @@ _Múltiples clientes y proyectos_
 **Desarrollador Full-Stack Jr — SolvoSoft** _(Ago. 2020 — Feb. 2021)_
 - Optimización de funcionalidades web con JavaScript sobre sistemas legados.
 - Mejoras de rendimiento y capacidad de respuesta de la interfaz de usuario.
+
+**Senior Python Developer — Ready Games** _(2020)_
 
 ## Proyectos Propios
 **NewsPulse — producto propio — newspulse.dev** _(2026)_
@@ -57,4 +60,4 @@ _Next.js 15 · React 19_
 - **Bachillerato / Educación Secundaria** — Liceo San Rafael de Alajuela (2015)
 
 ## Idiomas
-Español (Nativo), Inglés (Intermedio)
+Español (Nativo), Inglés (Básico)

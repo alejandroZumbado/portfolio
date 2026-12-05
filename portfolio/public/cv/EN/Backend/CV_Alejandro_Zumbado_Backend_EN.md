@@ -34,7 +34,10 @@ _Studio that takes on projects from various companies and distributes them acros
 **React / Frontend Developer — Freelance — independent projects** _(2021 — Present)_
 _API integrations for various clients_
 - Solucom — Remote Gate Access (2023): IoT access-control system with a Raspberry Pi (Python) as the physical controller, Vue.js frontend, and Laravel/PHP backend, synced over an API with a password database.
+- Soda Impresora Delta (2026): Flutter desktop app for a company cafeteria: logs purchases with a badge reader, tracks inventory and reports, and generates the payroll-deduction Excel; updates itself over the internet.
 - Integrated frontend applications with third-party REST APIs under varying requirements and deadlines.
+
+**Senior Python Developer — Ready Games** _(2020)_
 
 ## Independent Projects
 **NewsPulse — personal product — newspulse.dev** _(2026)_
@@ -60,4 +63,4 @@ _Supabase backend_
 - **High School Diploma** — Liceo San Rafael de Alajuela (2015)
 
 ## Languages
-Spanish (Native), English (Intermediate)
+Spanish (Native), English (Basic)

@@ -34,7 +34,10 @@ _Estudio que recibe proyectos de distintas empresas y los reparte entre su equip
 **Desarrollador React / Frontend — Freelance — proyectos independientes** _(2021 — Actualidad)_
 _Integraciones con APIs para distintos clientes_
 - Solucom — Apertura Remota (2023): sistema de control de acceso IoT con Raspberry Pi (Python) para el dispositivo físico, frontend en Vue.js y backend en Laravel/PHP, sincronizado por API con una base de datos de contraseñas.
+- Soda Impresora Delta (2026): app de escritorio en Flutter para la soda de una empresa: registra consumos con lector de carné, inventario y reportes, y genera el Excel de rebajo de planilla; se actualiza por internet.
 - Integración de aplicaciones frontend con APIs REST de terceros bajo requerimientos y plazos variables.
+
+**Senior Python Developer — Ready Games** _(2020)_
 
 ## Proyectos Propios
 **NewsPulse — producto propio — newspulse.dev** _(2026)_
@@ -60,4 +63,4 @@ _Backend con Supabase_
 - **Bachillerato / Educación Secundaria** — Liceo San Rafael de Alajuela (2015)
 
 ## Idiomas
-Español (Nativo), Inglés (Intermedio)
+Español (Nativo), Inglés (Básico)

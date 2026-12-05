@@ -7,7 +7,7 @@ Poás, Alajuela, Costa Rica | +506 6022-1640 | aazv.ale@gmail.com | github.com/a
 Self-taught developer specialized in React interfaces and interactive 3D/WebGL experiences. 4+ years building responsive UIs, reusable components, and immersive experiences (web VR, real-time interactive avatars). Currently at Opal Interactive, building the interface for an AI avatar and kiosk/AR apps for studio clients. Careful about performance and visual consistency across browsers and devices.
 
 ## Skills
-- **Frontend:** React, Next.js, Astro, HTML, CSS, TypeScript, JavaScript, Vue.js, Tailwind CSS
+- **Frontend:** React, Next.js, Astro, HTML, CSS, TypeScript, JavaScript, Vue.js, Tailwind CSS, Flutter (Dart)
 - **Graphics / 3D:** Three.js, WebGL, A-Frame.js (web VR), Shaders (Shader Graph)
 - **UI / UX:** Responsive design, Reusable components, Basic accessibility, Performance optimization
 - **Tooling:** Vite, Git/GitHub, Vitest, ESLint / Prettier
@@ -22,6 +22,7 @@ _Studio that takes on projects from various companies and distributes them acros
 **React / Frontend Developer — Freelance — independent projects** _(2021 — Present)_
 _Multiple clients and projects_
 - Solucom — Remote Gate Access (2023): IoT access-control system with a Raspberry Pi (Python) as the physical controller, Vue.js frontend, and Laravel/PHP backend, synced over an API with a password database.
+- Soda Impresora Delta (2026): Flutter desktop app for a company cafeteria: logs purchases with a badge reader, tracks inventory and reports, and generates the payroll-deduction Excel; updates itself over the internet.
 - Built multiple applications and components with React: clean architecture, reusable components, responsive design.
 - Implemented UI features, API integrations, bug fixes, and performance improvements under tight deadlines.
 
@@ -37,6 +38,8 @@ _Multiple clients and projects_
 **Full-Stack Developer (Jr) — SolvoSoft** _(Aug 2020 — Feb 2021)_
 - Optimized web features with JavaScript on legacy systems.
 - Improved UI performance and responsiveness.
+
+**Senior Python Developer — Ready Games** _(2020)_
 
 ## Independent Projects
 **NewsPulse — personal product — newspulse.dev** _(2026)_
@@ -57,4 +60,4 @@ _Next.js 15 · React 19_
 - **High School Diploma** — Liceo San Rafael de Alajuela (2015)
 
 ## Languages
-Spanish (Native), English (Intermediate)
+Spanish (Native), English (Basic)

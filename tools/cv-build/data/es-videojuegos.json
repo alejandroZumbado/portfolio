@@ -74,6 +74,12 @@
       "bullets": [
         "Experiencias web y VR interactivas con A-Frame.js: editores, mapas y contenido dinámico basado en base de datos."
       ]
+    },
+    {
+      "role": "Senior Python Developer",
+      "company": "Ready Games",
+      "dates": "2020",
+      "bullets": []
     }
   ],
   "projects": [
@@ -163,7 +169,7 @@
     },
     {
       "name": "Inglés",
-      "level": "Intermedio"
+      "level": "Básico"
     }
   ]
 }

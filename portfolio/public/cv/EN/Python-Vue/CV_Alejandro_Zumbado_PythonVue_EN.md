@@ -9,7 +9,7 @@ Self-taught developer with 4+ years building end-to-end web products. Backend wo
 ## Skills
 - **Languages:** Python, JavaScript, TypeScript, C#, PHP, SQL
 - **Backend:** FastAPI, Django, Node.js, Express, NestJS, REST APIs, Laravel, Supabase (PostgreSQL)
-- **Frontend:** Vue.js, React, Next.js, Astro, HTML, CSS, Tailwind CSS
+- **Frontend:** Vue.js, React, Next.js, Astro, HTML, CSS, Tailwind CSS, Flutter (Dart)
 - **AI / Data:** LLM integration (Gemini), RAG pipelines, content automation
 - **DevOps:** Git/GitHub, GitHub Actions (CI/CD), Vercel, Firebase
 
@@ -24,6 +24,7 @@ _Studio that takes on projects from various companies and distributes them acros
 **Full-Stack / Frontend Developer — Freelance — independent projects** _(2021 — Present)_
 _Multiple clients and projects_
 - Solucom — Remote Gate Access (2023): IoT access-control system with a Raspberry Pi (Python) as the physical controller, Vue.js frontend, and Laravel/PHP backend, synced over an API with a password database.
+- Soda Impresora Delta (2026): Flutter desktop app for a company cafeteria: logs purchases with a badge reader, tracks inventory and reports, and generates the payroll-deduction Excel; updates itself over the internet.
 - Built applications and components with React: clean architecture, reusable components, responsive design.
 - Integrated third-party APIs, fixed bugs, and improved performance under tight deadlines.
 
@@ -39,6 +40,8 @@ _Multiple clients and projects_
 **Full-Stack Developer (Jr) — SolvoSoft** _(Aug 2020 — Feb 2021)_
 - Developed and optimized web features with JavaScript and Django on legacy systems.
 - Collaborated with cross-functional teams to improve UI performance and responsiveness.
+
+**Senior Python Developer — Ready Games** _(2020)_
 
 ## Independent Projects
 **NewsPulse — personal product — newspulse.dev** _(2026)_
@@ -69,4 +72,4 @@ _Customer feedback collection system_
 - **High School Diploma** — Liceo San Rafael de Alajuela (2015)
 
 ## Languages
-Spanish (Native), English (Intermediate)
+Spanish (Native), English (Basic)

@@ -26,6 +26,8 @@ _Studio that takes on projects from various companies and distributes them acros
 **Full-Stack Developer, 3D/Web VR-focused (Jr/Mid) — IMMERSO** _(Apr 2021 — Jan 2023)_
 - Built interactive web and VR experiences with A-Frame.js: editors, maps, and database-driven content.
 
+**Senior Python Developer — Ready Games** _(2020)_
+
 ## Personal Game & VR Projects
 **Tinted Showdown — personal game — published** _(2025 — Present)_
 _2–4 player FFA multiplayer · Unity 6000 · PC / Android / WebGL_
@@ -63,4 +65,4 @@ _Homebrew C development for Game Boy (ZGB toolchain)_
 - **High School Diploma** — Liceo San Rafael de Alajuela (2015)
 
 ## Languages
-Spanish (Native), English (Intermediate)
+Spanish (Native), English (Basic)

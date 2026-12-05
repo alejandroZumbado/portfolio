@@ -33,7 +33,10 @@ _A studio that takes on projects from different companies to build with its team
 
 **Independent Developer (Freelance) — Various clients** _(2021 — Present)_
 - For a client (Solucom), built a remote gate-opening system: a small computer (Raspberry Pi) connected to the internet that talks to a website to control access.
+- For a company (Impresora Delta), built the program for its cafeteria: employees scan their badge, purchases are recorded, and a report is produced for payroll deduction.
 - Worked with different clients on web projects, adapting to each one's needs and short deadlines.
+
+**Senior Python Developer — Ready Games** _(2020)_
 
 ## Featured Personal Projects
 **NewsPulse (newspulse.dev) — personal project** _(2026)_
@@ -53,4 +56,4 @@ _A system for collecting customer opinions_
 - **High School Diploma** — Liceo San Rafael de Alajuela (2015)
 
 ## Languages
-Spanish (Native), English (Intermediate)
+Spanish (Native), English (Basic)

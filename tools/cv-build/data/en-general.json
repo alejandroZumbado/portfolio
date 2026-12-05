@@ -84,8 +84,15 @@
       "dates": "2021 — Present",
       "bullets": [
         "For a client (Solucom), built a remote gate-opening system: a small computer (Raspberry Pi) connected to the internet that talks to a website to control access.",
+        "For a company (Impresora Delta), built the program for its cafeteria: employees scan their badge, purchases are recorded, and a report is produced for payroll deduction.",
         "Worked with different clients on web projects, adapting to each one's needs and short deadlines."
       ]
+    },
+    {
+      "role": "Senior Python Developer",
+      "company": "Ready Games",
+      "dates": "2020",
+      "bullets": []
     }
   ],
   "projects": [
@@ -136,7 +143,7 @@
     },
     {
       "name": "English",
-      "level": "Intermediate"
+      "level": "Basic"
     }
   ]
 }

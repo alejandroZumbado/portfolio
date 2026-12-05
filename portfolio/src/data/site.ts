@@ -33,7 +33,7 @@ export const stats = [
 
 export const skillGroups: Record<string, string[]> = {
   "Lenguajes": ["JavaScript", "TypeScript", "Python", "C#", "C/C++", "PHP", "SQL", "Java"],
-  "Frontend": ["React", "Next.js", "Astro", "Vue.js", "Three.js / WebGL", "A-Frame.js (VR web)", "HTML/CSS", "Tailwind CSS", "Framer Motion", "React Hook Form"],
+  "Frontend": ["React", "Next.js", "Astro", "Vue.js", "Flutter (Dart)", "Three.js / WebGL", "A-Frame.js (VR web)", "HTML/CSS", "Tailwind CSS", "Framer Motion", "React Hook Form"],
   "Backend": ["Node.js", "Express", "NestJS", "Django", "Laravel / PHP", "REST APIs", "FastAPI", "Prisma", "Supabase (PostgreSQL)"],
   "Videojuegos / XR": ["Unity", "Netcode for GameObjects", "Unity Relay", "Photon", "Shader Graph", "ARFoundation", "WebXR", "Meta Quest / XREAL", "Android (build target)", "Empaquetado de assets Unity (UPM / Fab.com)", "GBDK / ZGB (Game Boy homebrew)"],
   "Hardware / IoT": ["Raspberry Pi", "Python (control de dispositivos)", "GPIO / periféricos embebidos"],
@@ -230,6 +230,7 @@ export const experience: TimelineEntry[] = [
     sub: "Múltiples clientes y proyectos",
     bullets: [
       "Solucom — Apertura Remota (2023): sistema de control de acceso IoT con Raspberry Pi (Python), frontend en Vue.js y backend en Laravel/PHP, sincronizado por API con una base de datos de contraseñas.",
+      "Soda Impresora Delta (2026): app de escritorio en Flutter para la soda de una empresa: registra consumos con lector de carné, inventario y reportes, y genera el Excel de rebajo de planilla; se actualiza por internet.",
       "Aplicaciones y componentes con React: arquitectura limpia, componentes reutilizables, diseño responsivo.",
       "Integración con APIs, corrección de errores y mejoras de rendimiento bajo plazos ajustados.",
     ],
@@ -259,6 +260,13 @@ export const experience: TimelineEntry[] = [
     bullets: [
       "Desarrollo y optimización de funcionalidades web con JavaScript y Django sobre sistemas legados.",
     ],
+  },
+  // Ready Games: confirmed by Alejandro (role + year 2020 only); don't invent tasks.
+  {
+    role: "Senior Python Developer",
+    company: "Ready Games",
+    dates: "2020",
+    bullets: [],
   },
   // Education: no university degree (self-taught). Don't add degrees he doesn't have.
   {

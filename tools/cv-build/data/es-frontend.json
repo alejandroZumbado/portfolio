@@ -28,7 +28,8 @@
       "TypeScript",
       "JavaScript",
       "Vue.js",
-      "Tailwind CSS"
+      "Tailwind CSS",
+      "Flutter (Dart)"
     ],
     "Gráficos / 3D": [
       "Three.js",
@@ -68,6 +69,7 @@
       "sub": "Múltiples clientes y proyectos",
       "bullets": [
         "Solucom — Apertura Remota (2023): sistema de control de acceso IoT con Raspberry Pi (Python) para el dispositivo físico, frontend en Vue.js y backend en Laravel/PHP, sincronizado por API con una base de datos de contraseñas.",
+        "Soda Impresora Delta (2026): app de escritorio en Flutter para la soda de una empresa: registra consumos con lector de carné, inventario y reportes, y genera el Excel de rebajo de planilla; se actualiza por internet.",
         "Desarrollo de múltiples aplicaciones y componentes con React.js: arquitectura limpia, componentes reutilizables, diseño responsivo.",
         "Implementación de UI, integración con APIs, corrección de errores y mejoras de rendimiento bajo plazos ajustados."
       ]
@@ -99,6 +101,12 @@
         "Optimización de funcionalidades web con JavaScript sobre sistemas legados.",
         "Mejoras de rendimiento y capacidad de respuesta de la interfaz de usuario."
       ]
+    },
+    {
+      "role": "Senior Python Developer",
+      "company": "Ready Games",
+      "dates": "2020",
+      "bullets": []
     }
   ],
   "projects": [
@@ -150,7 +158,7 @@
     },
     {
       "name": "Inglés",
-      "level": "Intermedio"
+      "level": "Básico"
     }
   ]
 }

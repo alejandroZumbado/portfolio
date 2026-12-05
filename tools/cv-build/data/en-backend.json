@@ -94,8 +94,15 @@
       "sub": "API integrations for various clients",
       "bullets": [
         "Solucom — Remote Gate Access (2023): IoT access-control system with a Raspberry Pi (Python) as the physical controller, Vue.js frontend, and Laravel/PHP backend, synced over an API with a password database.",
+        "Soda Impresora Delta (2026): Flutter desktop app for a company cafeteria: logs purchases with a badge reader, tracks inventory and reports, and generates the payroll-deduction Excel; updates itself over the internet.",
         "Integrated frontend applications with third-party REST APIs under varying requirements and deadlines."
       ]
+    },
+    {
+      "role": "Senior Python Developer",
+      "company": "Ready Games",
+      "dates": "2020",
+      "bullets": []
     }
   ],
   "projects": [
@@ -157,7 +164,7 @@
     },
     {
       "name": "English",
-      "level": "Intermediate"
+      "level": "Basic"
     }
   ]
 }

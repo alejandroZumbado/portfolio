@@ -8,7 +8,7 @@ Desarrollador autodidacta con más de 4 años de experiencia construyendo produc
 
 ## Habilidades
 - **Lenguajes:** JavaScript, TypeScript, Python, C#, PHP, SQL
-- **Frontend:** React, Next.js, Astro, Three.js / WebGL, HTML, CSS, Vue.js, Tailwind CSS
+- **Frontend:** React, Next.js, Astro, Three.js / WebGL, HTML, CSS, Vue.js, Tailwind CSS, Flutter (Dart)
 - **Backend:** Node.js, Express, NestJS, Django, REST APIs, FastAPI, Laravel, Supabase (PostgreSQL)
 - **IA / Datos:** Integración de LLMs (Gemini), pipelines RAG, automatización de contenido
 - **DevOps:** Git/GitHub, GitHub Actions (CI/CD), Vercel, Firebase, pnpm workspaces
@@ -24,6 +24,7 @@ _Estudio que recibe proyectos de distintas empresas y los reparte entre su equip
 **Desarrollador React / Frontend — Freelance — proyectos independientes** _(2021 — Actualidad)_
 _Múltiples clientes y proyectos_
 - Solucom — Apertura Remota (2023): sistema de control de acceso IoT con Raspberry Pi (Python) para el dispositivo físico, frontend en Vue.js y backend en Laravel/PHP, sincronizado por API con una base de datos de contraseñas.
+- Soda Impresora Delta (2026): app de escritorio en Flutter para la soda de una empresa: registra consumos con lector de carné, inventario y reportes, y genera el Excel de rebajo de planilla; se actualiza por internet.
 - Desarrollo de aplicaciones y componentes con React, arquitectura limpia y diseño responsivo.
 - Integración con APIs, corrección de errores y mejoras de rendimiento bajo plazos ajustados.
 
@@ -39,6 +40,8 @@ _Múltiples clientes y proyectos_
 **Desarrollador Full-Stack Jr — SolvoSoft** _(Ago. 2020 — Feb. 2021)_
 - Desarrollo y optimización de funcionalidades web con JavaScript y Django sobre sistemas legados.
 - Colaboración con equipos multifuncionales para mejorar rendimiento y capacidad de respuesta de la UI.
+
+**Senior Python Developer — Ready Games** _(2020)_
 
 ## Proyectos Propios
 **NewsPulse — producto propio — newspulse.dev** _(2026)_
@@ -65,4 +68,4 @@ _Sistema de recolección de feedback de clientes_
 - **Bachillerato / Educación Secundaria** — Liceo San Rafael de Alajuela (2015)
 
 ## Idiomas
-Español (Nativo), Inglés (Intermedio)
+Español (Nativo), Inglés (Básico)

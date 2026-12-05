@@ -84,8 +84,15 @@
       "dates": "2021 — Actualidad",
       "bullets": [
         "Para un cliente (Solucom), construí un sistema para abrir portones a distancia: una computadora pequeña (Raspberry Pi) conectada a internet que se comunica con una página web para controlar el acceso.",
+        "Para una empresa (Impresora Delta), creé el programa de su soda: los empleados pasan su carné, se anota lo que consumen y al final sale el reporte para rebajarlo de la planilla.",
         "He trabajado con distintos clientes en proyectos web, adaptándome a lo que cada uno necesitaba y a plazos cortos."
       ]
+    },
+    {
+      "role": "Senior Python Developer",
+      "company": "Ready Games",
+      "dates": "2020",
+      "bullets": []
     }
   ],
   "projects": [
@@ -136,7 +143,7 @@
     },
     {
       "name": "Inglés",
-      "level": "Intermedio"
+      "level": "Básico"
     }
   ]
 }

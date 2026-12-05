@@ -74,6 +74,12 @@
       "bullets": [
         "Built interactive web and VR experiences with A-Frame.js: editors, maps, and database-driven content."
       ]
+    },
+    {
+      "role": "Senior Python Developer",
+      "company": "Ready Games",
+      "dates": "2020",
+      "bullets": []
     }
   ],
   "projects": [
@@ -163,7 +169,7 @@
     },
     {
       "name": "English",
-      "level": "Intermediate"
+      "level": "Basic"
     }
   ]
 }

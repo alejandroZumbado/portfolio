@@ -26,6 +26,8 @@ _Estudio que recibe proyectos de distintas empresas y los reparte entre su equip
 **Desarrollador Full-Stack Jr/Mid (experiencias 3D/VR web) — IMMERSO** _(Abr. 2021 — Ene. 2023)_
 - Experiencias web y VR interactivas con A-Frame.js: editores, mapas y contenido dinámico basado en base de datos.
 
+**Senior Python Developer — Ready Games** _(2020)_
+
 ## Proyectos de Videojuegos y VR Propios
 **Tinted Showdown — juego propio — publicado** _(2025 — Actualidad)_
 _Multijugador 2–4 jugadores FFA · Unity 6000 · PC / Android / WebGL_
@@ -63,4 +65,4 @@ _Desarrollo homebrew en C para Game Boy (toolchain ZGB)_
 - **Bachillerato / Educación Secundaria** — Liceo San Rafael de Alajuela (2015)
 
 ## Idiomas
-Español (Nativo), Inglés (Intermedio)
+Español (Nativo), Inglés (Básico)
