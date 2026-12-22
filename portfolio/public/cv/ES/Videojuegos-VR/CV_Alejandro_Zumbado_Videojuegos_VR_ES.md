@@ -48,7 +48,7 @@ _Tower-defense · Unity · 500 niveles · PC / Android_
 _IA de autojuego (self-play) en Python_
 - Sistema en Python que aprende a jugar Cannons por autojuego y usa lo aprendido para diseñar niveles nuevos, corriendo en GitHub Actions.
 
-**One-Way Royale — juego propio — publicado** _(2021 — Actualidad)_
+**Ready Dash (antes One-Way Royale) — juego propio — publicado** _(2021 — Actualidad)_
 _Unity · Photon · Backend en Heroku_
 - Battle royale con backend propio en Heroku y multijugador vía Photon.
 

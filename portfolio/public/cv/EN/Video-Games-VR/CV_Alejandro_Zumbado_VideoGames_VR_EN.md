@@ -48,7 +48,7 @@ _Tower-defense · Unity · 500 levels · PC / Android_
 _Self-play game AI in Python_
 - Python system that learns to play Cannons through self-play and uses what it learns to design new levels, running on GitHub Actions.
 
-**One-Way Royale — personal game — published** _(2021 — Present)_
+**Ready Dash (formerly One-Way Royale) — personal game — published** _(2021 — Present)_
 _Unity · Photon · Heroku backend_
 - Battle royale game with a self-built Heroku backend and Photon multiplayer.
 

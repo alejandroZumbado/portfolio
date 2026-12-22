@@ -142,12 +142,12 @@ export const projects: Project[] = [
     repo: "https://github.com/alejandroZumbado/cannonslevelgen",
   },
   {
-    name: "One-Way Royale",
+    name: "Ready Dash (antes One-Way Royale)",
     emoji: "🕹️",
     description: "Battle royale en Unity con backend propio en Heroku y multijugador vía Photon. Build jugable en WebGL.",
     tech: ["Unity", "C#", "Photon", "Heroku", "WebGL"],
     categories: ["games"],
-    demo: "https://alejandrozumbado.github.io/one-way-build/",
+    demo: "https://alejandrozumbado.github.io/ready-dash/",
     repo: "https://github.com/JZ1999/One-Way-Royale",
   },
   {
@@ -220,7 +220,7 @@ export const experience: TimelineEntry[] = [
     sub: "Diseño, desarrollo, despliegue y mantenimiento de proyectos propios",
     bullets: [
       "Construí y publiqué NewsPulse: pipeline de noticias automatizado con IA, en línea en newspulse.dev.",
-      "Publiqué varios videojuegos multijugador en WebGL/Android (Tinted Showdown, Cannons, One-Way Royale) y desarrollo QuickLobby, un paquete de networking para Unity de próximo lanzamiento.",
+      "Publiqué varios videojuegos multijugador en WebGL/Android (Tinted Showdown, Cannons, Ready Dash) y desarrollo QuickLobby, un paquete de networking para Unity de próximo lanzamiento.",
     ],
   },
   {
